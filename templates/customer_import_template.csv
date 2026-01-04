@@ -1,0 +1,6 @@
+insurance_company_id,policy_number,full_name,gender,date_of_birth,phone,email,address,city,state,nomine_name,relationship_with_nominee,policy_start_date,policy_end_date,sum_insured,ipd_coverage_limit,remaining_balance
+1,POL123456,John Doe,male,1990-05-15,9876543210,john@example.com,123 Street,Mumbai,Maharashtra,Jane Doe,spouse,2024-01-01,2024-12-31,500000,500000,500000
+1,POL123457,Jane Smith,female,1985-08-20,9876543211,jane@example.com,456 Avenue,Delhi,Delhi,John Smith,spouse,2024-01-01,2024-12-31,750000,750000,750000
+2,POL123458,Raj Patel,male,1982-11-30,9876543212,raj@example.com,789 Road,Ahmedabad,Gujarat,Seema Patel,wife,2024-01-01,2024-12-31,1000000,1000000,1000000
+2,POL123459,Priya Sharma,female,1992-03-25,9876543213,priya@example.com,101 Apartment,Bangalore,Karnataka,Rahul Sharma,husband,2024-01-01,2024-12-31,300000,300000,300000
+3,POL123460,Mohan Kumar,male,1975-07-12,9876543214,mohan@example.com,202 Colony,Chennai,Tamil Nadu,Rani Kumar,wife,2024-01-01,2024-12-31,800000,800000,800000

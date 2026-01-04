@@ -1,0 +1,20 @@
+# Security and performance settings for uploads directory
+Options -Indexes
+
+# Prevent directory listing
+IndexIgnore *
+
+# Allow only specific file types to be accessed
+<FilesMatch "\.(pdf|jpg|jpeg|png|gif|doc|docx)$">
+    Require all granted
+</FilesMatch>
+
+# Deny access to PHP files and other executables
+<FilesMatch "\.(php|php5|php7|phtml|pl|py|jsp|asp|sh|cgi)$">
+    Require all denied
+</FilesMatch>
+
+# Prevent access to hidden files
+<FilesMatch "^\.">
+    Require all denied
+</FilesMatch>
